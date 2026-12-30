@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071c19">
+  <meta name="description" content="الموقع الرسمي لتطبيق صُحبة - رحلتك نحو الأفضل تبدأ بصُحبة.">
+
+  <title>صُحبة | SOHBA</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #061816;
+      color: #e6fffa;
+      min-height: 100vh;
+      line-height: 1.8;
+    }
+
+    .container {
+      width: min(92%, 1050px);
+      margin: auto;
+    }
+
+    header {
+      padding: 25px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 15px;
+      color: #042f2e;
+      background: #5eead4;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .brand {
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 15px 75px;
+      border: 1px solid #174c42;
+      border-radius: 30px;
+      background:
+        radial-gradient(ellipse at 50% 0%, #155e52 0%, transparent 65%),
+        #0a2520;
+    }
+
+    .tag {
+      display: inline-block;
+      border: 1px solid #2dd4bf;
+      color: #99f6e4;
+      padding: 6px 15px;
+      border-radius: 30px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 6vw, 55px);
+      margin-bottom: 18px;
+    }
+
+    .description {
+      color: #b9d9d2;
+      max-width: 630px;
+      margin: 0 auto 32px;
+      font-size: 17px;
+    }
+
+    .download-btn {
+      display: inline-block;
+      padding: 15px 36px;
+      color: #042f2e;
+      background: #5eead4;
+      border-radius: 15px;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 17px;
+      transition: .2s;
+    }
+
+    .download-btn:hover {
+      background: #99f6e4;
+      transform: translateY(-3px);
+    }
+
+    .version {
+      margin-top: 15px;
+      color: #a7c9c1;
+      font-size: 13px;
+    }
+
+    .features {
+      padding: 65px 0;
+    }
+
+    .features h2 {
+      text-align: center;
+      font-size: 29px;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .feature {
+      background: #0d2923;
+      border: 1px solid #174c42;
+      padding: 24px;
+      border-radius: 18px;
+    }
+
+    .feature h3 {
+      color: #99f6e4;
+      margin-bottom: 7px;
+    }
+
+    .feature p {
+      color: #b9d9d2;
+      font-size: 14px;
+    }
+
+    .releases {
+      display: block;
+      text-align: center;
+      color: #99f6e4;
+      margin-top: 25px;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      color: #8baea5;
+      padding: 30px 0;
+      border-top: 1px solid #174c42;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 65px 15px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">ص</div>
+      <div class="brand">صُحبة | SOHBA</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="tag">الموقع الرسمي لتطبيق صُحبة</span>
+
+        <h1>رحلتك نحو الأفضل تبدأ بصُحبة</h1>
+
+        <p class="description">
+          اجعل عبادتك وعاداتك اليومية رحلة من الالتزام والاستمرار،
+          وشارك أهدافك مع من يعينك على الخير.
+        </p>
+
+        <!-- استبدل الرابط بالرابط الحقيقي لملف APK -->
+        <a class="download-btn"
+           href="https://github.com/OWNER/APP_REPOSITORY/releases/latest/download/Sohba.apk">
+          ↓ تحميل تطبيق صُحبة
+        </a>
+
+        <p class="version">
+          Android · APK · تحميل مجاني
+        </p>
+      </section>
+
+      <section class="features">
+        <h2>رحلتك مع صُحبة</h2>
+
+        <div class="grid">
+          <article class="feature">
+            <h3>المجموعات والتحديات</h3>
+            <p>أنشئ مجموعة وشارك أصدقاءك رحلة الالتزام.</p>
+          </article>
+
+          <article class="feature">
+            <h3>الأوراد اليومية</h3>
+            <p>تابع أورادك اليومية وسجل إنجازك.</p>
+          </article>
+
+          <article class="feature">
+            <h3>التذكيرات</h3>
+            <p>احصل على تذكيرات تساعدك على الاستمرار.</p>
+          </article>
+
+          <article class="feature">
+            <h3>متابعة الإنجاز</h3>
+            <p>تابع تقدمك وتعرف على إنجازاتك.</p>
+          </article>
+        </div>
+
+        <a class="releases"
+           href="https://github.com/OWNER/APP_REPOSITORY/releases">
+          عرض جميع الإصدارات وسجل التحديثات
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      صُحبة SOHBA · جميع الحقوق محفوظة
+    </footer>
+
+  </div>
+</body>
+</html>
